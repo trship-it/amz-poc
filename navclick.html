@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NAV CLICK TEST</title>
+  <style>html,body{margin:0;width:100%;height:100%;background:#fff}button{width:100%;height:100%;font-size:24px}</style>
+</head>
+<body>
+  <button id="b">CLICK FOR POC</button>
+  <script>
+    document.getElementById('b').addEventListener('click', function () {
+      try { location.href = 'poc:discord-test'; } catch (e) { document.title = 'ERR ' + e; }
+    });
+  </script>
+</body>
+</html>
